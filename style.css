@@ -61,6 +61,13 @@ body {
   background-color: var(--bg-card);
   color: var(--text-primary);
   min-width: 210px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
 .search-form button {
@@ -72,6 +79,7 @@ body {
   background-color: var(--accent);
   color: #ffffff;
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 .search-form button:hover {
@@ -90,6 +98,7 @@ body {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
   padding: 24px;
   display: flex;
   flex-wrap: wrap;
@@ -144,6 +153,7 @@ body {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
   padding: 24px;
 }
 
@@ -170,6 +180,12 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forecast-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
 }
 
 .day-name {
