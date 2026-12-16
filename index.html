@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <h1>WeatherNow</h1>
+    <form class="search-form" aria-label="City weather search">
+      <label for="city-input">City Name</label>
+      <input
+        id="city-input"
+        type="text"
+        placeholder="Enter a city (e.g., Bengaluru)"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main class="dashboard">
+    <section class="current-weather" aria-label="Current weather">
+      <div class="current-main">
+        <div>
+          <h2 class="city-name">Bengaluru</h2>
+          <p class="condition">Partly Cloudy</p>
+        </div>
+        <div class="weather-icon" aria-hidden="true">⛅</div>
+        <p class="current-temp">28°C</p>
+      </div>
+
+      <dl class="current-details">
+        <div>
+          <dt>Wind Speed</dt>
+          <dd class="wind-speed">14 km/h</dd>
+        </div>
+        <div>
+          <dt>Humidity</dt>
+          <dd class="humidity">62%</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="forecast-section" aria-label="7-day forecast">
+      <h2>7-Day Forecast</h2>
+      <div class="forecast-row">
+        <article class="forecast-card">
+          <p class="day-name">Mon</p>
+          <p class="forecast-icon" aria-hidden="true">☀️</p>
+          <p class="temp-range">30°C / 21°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Tue</p>
+          <p class="forecast-icon" aria-hidden="true">⛅</p>
+          <p class="temp-range">29°C / 20°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Wed</p>
+          <p class="forecast-icon" aria-hidden="true">🌧️</p>
+          <p class="temp-range">26°C / 19°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Thu</p>
+          <p class="forecast-icon" aria-hidden="true">🌦️</p>
+          <p class="temp-range">27°C / 20°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Fri</p>
+          <p class="forecast-icon" aria-hidden="true">☀️</p>
+          <p class="temp-range">31°C / 22°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Sat</p>
+          <p class="forecast-icon" aria-hidden="true">☁️</p>
+          <p class="temp-range">28°C / 21°C</p>
+        </article>
+
+        <article class="forecast-card">
+          <p class="day-name">Sun</p>
+          <p class="forecast-icon" aria-hidden="true">☀️</p>
+          <p class="temp-range">30°C / 21°C</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
